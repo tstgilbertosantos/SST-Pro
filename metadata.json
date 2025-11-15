@@ -1,0 +1,5 @@
+{
+  "name": "SST Pro - Gestão de Saúde e Segurança",
+  "description": "Uma aplicação completa para gestão de Saúde e Segurança do Trabalho (SST), cobrindo desde o controle de colaboradores e acidentes até a gestão de EPIs, auditorias e planos de ação. A interface é projetada para ser intuitiva, com dashboards visuais para monitoramento de KPIs.",
+  "requestFramePermissions": []
+}
